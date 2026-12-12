@@ -1,0 +1,36 @@
+footer {
+    background-color: red;
+}
+header {
+    background-color: red;
+}
+.columns {
+    display: flex;
+}
+.col {
+    flex: 50%;
+    margin: 20px;
+    color: white;
+}
+main {
+    padding: 10px;
+    background-color: silver;
+}
+.post {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    display: flex;
+}
+.post img {
+    margin: 20px;
+}
+h3 {
+  font-family: "Yeseva One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+iframe {
+    border-radius: 10%;
+}
